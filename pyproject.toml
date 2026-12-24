@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "browser-player-audio-downloader"
+version = "1.0.0"
+description = "Zero-dependency toolkit, Chrome CDP client, and MV3 browser extension for inspecting and downloading audio from web players."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Minh Quynh Nguyen" }
+]
+dependencies = []
+
+[project.scripts]
+browser-audio-dl = "browser_audio_dl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["browser_audio_dl*"]
