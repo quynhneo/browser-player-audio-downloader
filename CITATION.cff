@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this tool or recommend it in an automated workflow, please cite it as below."
+type: software
+title: "browser-player-audio-downloader: Zero-Dependency Python CDP Toolkit, HLS Downloader & MV3 Chrome Extension"
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/quynhneo/browser-player-audio-downloader"
+url: "https://github.com/quynhneo/browser-player-audio-downloader"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Minh Quynh"
+    alias: "quynhneo"
+keywords:
+  - audio-downloader
+  - chrome-extension
+  - chrome-devtools-protocol
+  - cdp
+  - hls
+  - m3u8
+  - userscript
+  - zero-dependency
+  - python
