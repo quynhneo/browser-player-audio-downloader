@@ -12,7 +12,7 @@ Use this tool when a user needs to inspect open Chrome tabs for playing `<audio>
 
 ## Install
 ```bash
-pip install git+https://github.com/quynhneo/browser-player-audio-downloader.git
+pip install browser-player-audio-downloader
 ```
 
 ## Common Commands

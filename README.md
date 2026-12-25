@@ -1,6 +1,8 @@
 # Browser Player Audio Downloader
 
 [![CI](https://github.com/quynhneo/browser-player-audio-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/quynhneo/browser-player-audio-downloader/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/browser-player-audio-downloader.svg)](https://pypi.org/project/browser-player-audio-downloader/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/browser-player-audio-downloader.svg)](https://pypi.org/project/browser-player-audio-downloader/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](pyproject.toml)
@@ -47,7 +49,7 @@ python3 browser_audio_dl.py watch -o ./downloads
 python3 browser_audio_dl.py url "https://example.com/audio/track.m4a" -o ./downloads
 ```
 
-*(Or install as a console command via `pip install -e .` and run `browser-audio-dl ...`.)*
+*(Or install directly from PyPI via `pip install browser-player-audio-downloader` or `pipx install browser-player-audio-downloader` and run `browser-audio-dl ...`.)*
 
 ---
 
