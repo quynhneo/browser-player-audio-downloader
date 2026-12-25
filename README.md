@@ -1,6 +1,21 @@
 # Browser Player Audio Downloader
 
-A **zero-dependency** Python 3.9+ toolkit, Chrome DevTools Protocol (CDP) live audio inspector, and Manifest V3 browser extension for detecting and downloading unencrypted progressive HTTP audio (`.mp3`, `.m4a`, `.wav`, `.ogg`, `.flac`, `.aac`) and HLS (`.m3u8`) streams from browser-based web audio players.
+[![CI](https://github.com/quynhneo/browser-player-audio-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/quynhneo/browser-player-audio-downloader/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](pyproject.toml)
+
+A **zero-dependency** Python 3.9+ toolkit, Chrome DevTools Protocol (CDP) live audio inspector, Manifest V3 Chrome extension, and userscript for detecting and downloading unencrypted progressive HTTP audio (`.mp3`, `.m4a`, `.wav`, `.ogg`, `.flac`, `.aac`) and HLS (`.m3u8`) streams from browser-based web audio players.
+
+---
+
+## Choose Your Mode
+
+| Mode | Best For | Install |
+|---|---|---|
+| **Python CDP CLI** (`browser_audio_dl.py`) | Batch downloads, continuous watch mode, HLS `.m3u8` capture, custom site adapters | Zero deps (`python3` 3.9+) |
+| **Chrome Extension** (`chrome-extension/`) | 1-click download button & auto-download toggle directly inside Chrome | Load unpacked in `chrome://extensions` |
+| **Userscript** (`userscript/`) | Quick drop-in via Tampermonkey / Violentmonkey or DevTools Console | Paste or install `.user.js` |
 
 ---
 
@@ -83,10 +98,16 @@ Install `userscript/browser-player-audio-downloader.user.js` in **Tampermonkey**
 
 ---
 
+## Testing
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## Scope
 
 Designed for personal offline playback and inspection of unencrypted progressive HTTP audio and standard unencrypted HLS streams. Encrypted DRM/EME streams are not supported.
 
 ## License
 
-MIT
+[MIT](LICENSE)

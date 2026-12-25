@@ -5,14 +5,46 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "browser-player-audio-downloader"
 version = "1.0.0"
-description = "Zero-dependency toolkit, Chrome CDP client, and MV3 browser extension for inspecting and downloading audio from web players."
+description = "Zero-dependency Python CDP toolkit, HTTP/HLS (.m3u8) downloader, MV3 Chrome extension, and userscript for downloading audio from browser-based web players."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [
   { name = "Minh Quynh Nguyen" }
 ]
+keywords = [
+  "audio-downloader",
+  "chrome-extension",
+  "chrome-devtools-protocol",
+  "cdp",
+  "hls",
+  "m3u8",
+  "userscript",
+  "web-audio",
+  "zero-dependency",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Internet :: WWW/HTTP",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/quynhneo/browser-player-audio-downloader"
+Repository = "https://github.com/quynhneo/browser-player-audio-downloader"
+Issues = "https://github.com/quynhneo/browser-player-audio-downloader/issues"
 
 [project.scripts]
 browser-audio-dl = "browser_audio_dl.cli:main"
